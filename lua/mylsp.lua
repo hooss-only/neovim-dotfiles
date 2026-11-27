@@ -82,3 +82,5 @@ vim.lsp.config('ts_ls', {
   capabilities = capabilities,
 })
 
+
+vim.lsp.enable('zls')

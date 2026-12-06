@@ -84,3 +84,13 @@ vim.lsp.config('ts_ls', {
 
 
 vim.lsp.enable('zls')
+vim.lsp.config('zls', {
+  on_attach = on_attach,
+  capabilities = capabilities,
+})
+
+vim.lsp.enable('html')
+vim.lsp.config('html', {
+  on_attach = on_attach,
+  capabilities = capabilities,
+})

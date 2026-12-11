@@ -44,7 +44,11 @@ require('lualine').setup {
 }
 
 -- ibl
-require("ibl").setup()
+require("ibl").setup({
+  scope = {
+    enabled = false,
+  },
+})
 
 -- treesitter
 vim.api.nvim_create_autocmd('FileType', {
